@@ -2,6 +2,21 @@
 
 Every hardware reading the target machine exposes: temperatures, fan speeds, voltages, power and current, each kind on its own history chart (up to 8 series) plus a table of every reading.
 
+## Installing
+
+This module is not part of the app download. Install it from **Settings →
+Modules**, by any of:
+
+- **Official list** - pick *Sensors* from the list the app ships;
+- **GitHub repo** - `FireStarsSoft/Bored-Manager-Sensors`, which installs the latest
+  release;
+- **From file** - the `sensors-<version>.zip` attached to a
+  [release](https://github.com/FireStarsSoft/Bored-Manager-Sensors/releases).
+
+It needs Bored Manager **0.4.0** or newer and installs switched **on**. Source,
+issues and changelog live in
+[FireStarsSoft/Bored-Manager-Sensors](https://github.com/FireStarsSoft/Bored-Manager-Sensors).
+
 ## What it adds
 
 | Where | What |

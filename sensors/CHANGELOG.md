@@ -2,6 +2,24 @@
 
 All notable changes to the Sensors module. Versions are independent of the app's.
 
+## 2.1.3
+
+- **The module now lives in its own repository** and is installed rather than
+  shipped: [FireStarsSoft/Bored-Manager-Sensors](https://github.com/FireStarsSoft/Bored-Manager-Sensors).
+  Bored Manager 0.4.3 is the first release that does not bundle it - get it
+  from Settings → Modules (the official list, `FireStarsSoft/Bored-Manager-Sensors`, or the
+  release zip). An install that already has the bundled version keeps working
+  untouched across the app update, and updating to 2.1.3 keeps its history
+  and its Sensors widget setting: nothing about the module's behaviour,
+  manifest ids or stored shapes changed here.
+- README: an Installing section, since the module is no longer in the app
+  download, and a link back to the repository.
+- `minAppVersion` raised from `0.3.2` to **0.4.0**. The charts have declared
+  `maxSeries` since 2.1.0 and only a 0.3.6-or-newer renderer honours it, so the
+  old floor let a 0.3.2 app install a module whose charts would quietly draw
+  every series instead of the eight they cap at. 0.4.0 is the oldest release
+  this module is built and tested against.
+
 ## 2.1.2
 
 - Fixed: two hwmon devices that report the same chip name (two NVMe drives, several SATA drives under `drivetemp`) produced identical sensor labels when lm-sensors was not installed. The Temperature chart silently kept only the last reading for that label, and the Sensors table rendered duplicate row ids. The hwmon fallback now folds each device's own hwmon id into its chip name, so same-named devices are told apart the same way `sensors -u` already tells apart two same-named chips on different buses.
