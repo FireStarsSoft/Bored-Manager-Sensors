@@ -1,6 +1,6 @@
 # Sensors
 
-Every hardware reading the target machine exposes: temperatures, fan speeds, voltages, power and current, each kind on its own history chart (up to 8 series) plus a table of every reading.
+Read temperatures, fan speeds, voltages, power and current from the target machine. Each kind has a live chart with up to eight series, plus a table of readings. The module keeps the last five minutes of readings in memory to seed the charts; it does not write persistent sensor history.
 
 ## Installing
 
@@ -40,6 +40,7 @@ The sysfs fallback reads `temp*_input`, `fan*_input`, `in*_input`, `power*_input
 | Setting | Effect |
 |---|---|
 | Update intervals → **Sensors** (fast) | how often the readings are taken; `paused` stops the poller |
+| Data collection → **Hardware sensors** | `Always (background)` (default), `While page/card is visible` or `Off` for sensor polling |
 | Overview → **Sensors** | whether the Overview widget is shown |
 
 ## When it shows nothing
